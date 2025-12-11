@@ -1,0 +1,15 @@
+H:/Projects/matrixmul4x4/sim/matrix_mul_4x4.v {1 {vlog -work work H:/Projects/matrixmul4x4/sim/matrix_mul_4x4.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module matrix_mul_4x4
+
+Top level modules:
+	matrix_mul_4x4
+
+} {} {}} H:/Projects/matrixmul4x4/sim/dot_product_4.v {1 {vlog -work work H:/Projects/matrixmul4x4/sim/dot_product_4.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module dot_product_4
+
+Top level modules:
+	dot_product_4
+
+} {} {}}

@@ -1,0 +1,62 @@
+m255
+K3
+13
+cModel Technology
+Z0 dH:\Quartus
+vdot_product_4
+Z1 !s100 AMJjQB_<E:HFL^N?RlAAC3
+Z2 IC];2Cif?4eDMolU6BV5;U0
+Z3 VEg?R>]:B4EVBI6[CCD72N0
+Z4 dH:\Projects\matrixmul4x4
+Z5 w1765440584
+Z6 8H:/Projects/matrixmul4x4/sim/dot_product_4.v
+Z7 FH:/Projects/matrixmul4x4/sim/dot_product_4.v
+L0 1
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|work|H:/Projects/matrixmul4x4/sim/dot_product_4.v|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1765441454.351000
+Z12 !s107 H:/Projects/matrixmul4x4/sim/dot_product_4.v|
+!s101 -O0
+vmatrix_mul_4x4
+Z13 !s100 8cPNLmW`>[[ZMnCaU=c133
+Z14 I>Geh1CzRIzF?FUe9>Oj950
+Z15 VZ9hcGP^Jfz0L=d8JDi_RN1
+R4
+Z16 w1765439763
+Z17 8H:/Projects/matrixmul4x4/sim/matrix_mul_4x4.v
+Z18 FH:/Projects/matrixmul4x4/sim/matrix_mul_4x4.v
+L0 1
+R8
+r1
+31
+Z19 !s90 -reportprogress|300|-work|work|H:/Projects/matrixmul4x4/sim/matrix_mul_4x4.v|
+R10
+Z20 !s108 1765441454.286000
+Z21 !s107 H:/Projects/matrixmul4x4/sim/matrix_mul_4x4.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb_matrix_mul
+!i10b 1
+!s100 JcVhEeINiFkL7ezJUbHIA2
+If[Q=V0:?hIlR;e`10;=QF2
+Z22 VdN2566kZAEN7PihjAc=5R2
+R4
+w1765441438
+Z23 8H:/Projects/matrixmul4x4/tb/tb_matrix_mul.v
+Z24 FH:/Projects/matrixmul4x4/tb/tb_matrix_mul.v
+L0 3
+R8
+r1
+!s85 0
+31
+!s108 1765441454.423000
+!s107 H:/Projects/matrixmul4x4/tb/tb_matrix_mul.v|
+Z25 !s90 -reportprogress|300|-work|work|H:/Projects/matrixmul4x4/tb/tb_matrix_mul.v|
+!s101 -O0
+R10
